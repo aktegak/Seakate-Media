@@ -6,6 +6,7 @@ import { Link } from 'react-router-dom';
  
 import { useLocation } from 'react-router-dom';
 import logoImage from './assets/Seakate Media logo.png'; // Import your logo image
+import brandingImage from './assets/1st/jrzmqrsmc4rhr7kom8aw.jpg';
  
 const AboutPage: React.FC = () => {
   useEffect(() => {
@@ -87,28 +88,8 @@ const AboutPage: React.FC = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             <div className="bg-[#04E4D8] p-16 rounded-sm flex items-center justify-center">
-              <div className="relative">
-                <div className="brand-logos flex flex-col items-center">
-                  <div className="text-black text-4xl font-bold mb-4">
-                    <div className="flex items-center">
-                      <span className="transform -rotate-90 text-sm mr-2 font-playfair">THE</span>
-                      <span>BA</span>
-                      <span className="transform rotate-90 text-sm ml-2 font-playfair">ACADEMY</span>
-                    </div>
-                  </div>
-                  <img 
-                    src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg" 
-                    alt="Brand Logo" 
-                    className="w-32 h-auto"
-                  />
-                </div>
-                <div className="flex mt-8 justify-center">
-                  <div className="w-2 h-2 bg-black rounded-full mx-1"></div>
-                  <div className="w-2 h-2 bg-black rounded-full mx-1"></div>
-                  <div className="w-2 h-2 bg-black rounded-full mx-1"></div>
-                  <div className="w-2 h-2 bg-black rounded-full mx-1"></div>
-                  <div className="w-2 h-2 bg-black rounded-full mx-1"></div>
-                </div>
+              <div className="bg-white rounded-lg p-6 shadow-xl">
+                <img src={logoImage} alt="Seakate Media" className="w-48 h-auto" />
               </div>
             </div>
             
@@ -128,27 +109,7 @@ const AboutPage: React.FC = () => {
     <div className="flex flex-col md:flex-row-reverse gap-12">
       {/* Image Right */}
       <div className="bg-[#04E4D8] p-16 rounded-sm flex items-center justify-center md:w-1/2">
-        <div className="relative">
-          <div className="brand-logos flex flex-col items-center">
-            <div className="text-black text-4xl font-bold mb-4">
-              <div className="flex items-center">
-                <span className="transform -rotate-90 text-sm mr-2 font-playfair">THE</span>
-                <span>BA</span>
-                <span className="transform rotate-90 text-sm ml-2 font-playfair">ACADEMY</span>
-              </div>
-            </div>
-            <img 
-              src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg" 
-              alt="Brand Logo" 
-              className="w-32 h-auto"
-            />
-          </div>
-          <div className="flex mt-8 justify-center">
-            {[...Array(5)].map((_, i) => (
-              <div key={i} className="w-2 h-2 bg-black rounded-full mx-1" />
-            ))}
-          </div>
-        </div>
+        <img src={brandingImage} alt="Seakate Media at work" className="w-full h-auto rounded-lg shadow-xl" />
       </div>
 
       {/* Text Left */}
@@ -163,42 +124,6 @@ const AboutPage: React.FC = () => {
   </div>
 </section>
 
-      {/* Team Section */}
-      <section className="py-5">
-        <div className="container mx-auto px-4">
-          <h2 className="text-5xl md:text-6xl mb-8 heading-font">Get To Know Us</h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
-            {[
-              {
-                id: 1,
-                image: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=600"
-              },
-              {
-                id: 2,
-                image: "https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=600"
-              },
-              {
-                id: 3,
-                image: "https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=600"
-              }
-            ].map(member => (
-              <div key={member.id} className="bg-white rounded-lg overflow-hidden transform transition-transform duration-300 hover:scale-105">
-                <img 
-                  src={member.image} 
-                  alt="Team Member" 
-                  className="w-full h-[400px] object-cover"
-                />
-              </div>
-            ))}
-          </div>
-
-          <div className="max-w-4xl">
-
-            
-          </div>
-        </div>
-      </section>
       <Footer />
     </main>
     

@@ -27,25 +27,25 @@ export function Footer() {
               <li>hello@seakatemedia.com.au</li>
               
               <li>Address: 7 Durham Street</li>
-              <li>Mount Druitt, 2770 , NSW</li>
+              <li>Mount Druitt, 2770, NSW</li>
             </ul>
           </div>
           <div>
             <h4 className="text-[#04E4D8] font-bold mb-4">Follow Us</h4>
             <div className="flex space-x-4">
-  <a href="https://www.facebook.com/yourprofile" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.facebook.com/seakatemedia" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
     <Facebook className="w-6 h-6 text-gray-400 hover:text-[#04E4D8] cursor-pointer transition-colors" />
   </a>
-  <a href="https://twitter.com/yourprofile" target="_blank" rel="noopener noreferrer">
+  <a href="https://twitter.com/seakatemedia" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
     <Twitter className="w-6 h-6 text-gray-400 hover:text-[#04E4D8] cursor-pointer transition-colors" />
   </a>
-  <a href="https://www.instagram.com/yourprofile" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.instagram.com/seakatemedia" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
     <Instagram className="w-6 h-6 text-gray-400 hover:text-[#04E4D8] cursor-pointer transition-colors" />
   </a>
-  <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.linkedin.com/company/seakatemedia" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
     <Linkedin className="w-6 h-6 text-gray-400 hover:text-[#04E4D8] cursor-pointer transition-colors" />
   </a>
-  <a href="mailto:your@email.com">
+  <a href="mailto:hello@seakatemedia.com.au" aria-label="Email">
     <Mail className="w-6 h-6 text-gray-400 hover:text-[#04E4D8] cursor-pointer transition-colors" />
   </a>
 </div>
@@ -53,7 +53,7 @@ export function Footer() {
           </div>
         </div>
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; {new Date().getFullYear()} Sekeat Media. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Seakate Media. All rights reserved.</p>
         </div>
       </div>
     </footer>

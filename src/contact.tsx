@@ -1,32 +1,8 @@
 import React from 'react';
-import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
+import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin } from 'lucide-react';
 import { Footer } from './footer';
 import { Link, useLocation } from 'react-router-dom';
 import logoImage from './assets/Seakate Media logo.png';
-
-const testimonials = [
-  {
-    name: "Sarah Johnson",
-    role: "Marketing Director",
-    company: "TechCorp",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
-    testimonial: "Seakate Media transformed our brand narrative through exceptional videography. Their creative vision and professional execution exceeded our expectations."
-  },
-  {
-    name: "Michael Chen",
-    role: "Event Coordinator",
-    company: "EventPro",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
-    testimonial: "The live streaming service provided by Seakate Media was flawless. They made our virtual event feel as engaging as an in-person experience."
-  },
-  {
-    name: "Emily Rodriguez",
-    role: "Creative Director",
-    company: "Design Studio",
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80",
-    testimonial: "Their photography work captures the essence of our products perfectly. The team's attention to detail and creativity is unmatched."
-  }
-];
 
 function Contact() {
   const location = useLocation();
@@ -107,13 +83,6 @@ function Contact() {
               </div>
             </div>
 
-            <div className="flex items-start space-x-4">
-              <Phone className="w-6 h-6 text-[#04E4D8] mt-1" />
-              <div>
-                <h3 className="text-xl font-bold text-white mb-2 font-playfair">Call Us</h3>
-                <p className="text-gray-300 font-montserrat">+1 (555) 123-4567</p>
-              </div>
-            </div>
 
             <div className="flex items-start space-x-4">
               <Mail className="w-6 h-6 text-[#04E4D8] mt-1" />
@@ -144,36 +113,6 @@ function Contact() {
         </div>
       </section>
 
-      {/* Testimonials */}
-      <section className="py-20 px-4 bg-gray-900/30">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-bold text-[#04E4D8] mb-16 text-center font-playfair">
-            What Our Clients Say
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-            {testimonials.map((testimonial, index) => (
-              <div
-                key={index}
-                className="bg-gray-800/50 p-8 rounded-lg backdrop-blur-sm hover:transform hover:scale-105 transition-all duration-300"
-              >
-                <div className="flex items-center space-x-4 mb-6">
-                  <img
-                    src={testimonial.image}
-                    alt={testimonial.name}
-                    className="w-16 h-16 rounded-full object-cover"
-                  />
-                  <div>
-                    <h3 className="text-xl font-bold text-white font-playfair">{testimonial.name}</h3>
-                    <p className="text-[#04E4D8] font-montserrat">{testimonial.role}</p>
-                    <p className="text-gray-400 text-sm font-montserrat">{testimonial.company}</p>
-                  </div>
-                </div>
-                <p className="text-gray-300 italic font-montserrat">"{testimonial.testimonial}"</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <Footer />
     </div>
