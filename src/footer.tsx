@@ -25,9 +25,8 @@ export function Footer() {
             <h4 className="text-[#04E4D8] font-bold mb-4">Contact</h4>
             <ul className="space-y-2 text-gray-400">
               <li>hello@seakatemedia.com.au</li>
-              
-              <li>Address: 7 Durham Street</li>
-              <li>Mount Druitt, 2770, NSW</li>
+              <li><a href="tel:+61480024142" className="hover:text-[#04E4D8] transition-colors">0480 024 142</a></li>
+              <li>Western Sydney &middot; Available NSW-wide</li>
             </ul>
           </div>
           <div>

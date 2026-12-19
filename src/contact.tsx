@@ -1,5 +1,5 @@
 import React from 'react';
-import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin } from 'lucide-react';
+import { Facebook, Twitter, Instagram, Linkedin, Mail, MapPin, Phone } from 'lucide-react';
 import { Footer } from './footer';
 import { Link, useLocation } from 'react-router-dom';
 import logoImage from './assets/Seakate Media logo.png';
@@ -73,22 +73,28 @@ function Contact() {
           
           <div className="space-y-8">
             <div className="flex items-start space-x-4">
-              <MapPin className="w-6 h-6 text-[#04E4D8] mt-1" />
+              <Phone className="w-6 h-6 text-[#04E4D8] mt-1" />
               <div>
-                <h3 className="text-xl font-bold text-white mb-2 font-playfair">Visit Us</h3>
+                <h3 className="text-xl font-bold text-white mb-2 font-playfair">Call Us</h3>
                 <p className="text-gray-300 font-montserrat">
-                  7 Durham Street,<br />
-                  Mount Druitt, 2770, NSW
+                  <a href="tel:+61480024142" className="hover:text-[#04E4D8] transition-colors">0480 024 142</a>
                 </p>
               </div>
             </div>
-
 
             <div className="flex items-start space-x-4">
               <Mail className="w-6 h-6 text-[#04E4D8] mt-1" />
               <div>
                 <h3 className="text-xl font-bold text-white mb-2 font-playfair">Email Us</h3>
                 <p className="text-gray-300 font-montserrat">hello@seakatemedia.com.au</p>
+              </div>
+            </div>
+
+            <div className="flex items-start space-x-4">
+              <MapPin className="w-6 h-6 text-[#04E4D8] mt-1" />
+              <div>
+                <h3 className="text-xl font-bold text-white mb-2 font-playfair">Service Area</h3>
+                <p className="text-gray-300 font-montserrat">Western Sydney &middot; Available NSW-wide</p>
               </div>
             </div>
           </div>
